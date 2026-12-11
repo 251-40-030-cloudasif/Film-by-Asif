@@ -13,6 +13,6 @@ Official personal photography and filmmaking portfolio of Asif Ahmad Udoy.
 
 All HTML/CSS/JavaScript and WebP photos live in the repository root and `assets/photos/`. The six Facebook-generated video previews are downloaded to `assets/video-thumbnails/`, because static GitHub Pages does not support Vercel serverless functions.
 
-The site is a static HTML/CSS/JS project; no npm or build step is necessary. A GitHub Actions workflow imports and validates the entire current Vercel site and the six original public Facebook cover frames. Run **Actions → Import Film By Asif site and images → Run workflow** to refresh the site from Vercel later.
+The site is a static HTML/CSS/JS project; no npm or build step is necessary. A GitHub Actions workflow imports and validates the entire current Vercel site and the six original public Facebook cover frames. The import source is pinned in **.github/portfolio-manifest.json** so future changes to the Vercel website will not silently replace this backup. To import a newer version, update that source URL and run **Actions → Import Film By Asif site and images → Run workflow**.
 
 Video links still open the original Facebook posts, and their visibility depends on Facebook's audience permissions.
